@@ -47,7 +47,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/navigator.trocdigital.io.ico",
     "slug": "navigator-frontend-service",
     "status": "up",
-    "uptime": "85.81%",
+    "uptime": "85.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -288,8 +288,8 @@
     "status": "down",
     "uptime": "90.52%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "81.47%",
-    "uptimeMonth": "20.13%",
+    "uptimeWeek": "85.02%",
+    "uptimeMonth": "20.95%",
     "uptimeYear": "87.88%",
     "time": 505,
     "timeDay": 0,
@@ -380,10 +380,10 @@
     "url": "https://employee-hub.erp.trocdigital.io/",
     "icon": "https://icons.duckduckgo.com/ip3/employee-hub.erp.trocdigital.io.ico",
     "slug": "odoo-employee-hub",
-    "status": "up",
+    "status": "down",
     "uptime": "97.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.90%",
     "time": 482,
@@ -405,7 +405,8 @@
       "2026-03-23": 1440,
       "2026-03-22": 1440,
       "2026-03-21": 728,
-      "2026-08-10": 23
+      "2026-08-10": 23,
+      "2026-12-24": 1
     }
   },
   {
