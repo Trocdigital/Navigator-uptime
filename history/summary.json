@@ -26,10 +26,10 @@
     "slug": "navigator-api",
     "status": "down",
     "uptime": "99.83%",
-    "uptimeDay": "66.52%",
-    "uptimeWeek": "95.22%",
-    "uptimeMonth": "98.90%",
-    "uptimeYear": "99.89%",
+    "uptimeDay": "62.73%",
+    "uptimeWeek": "94.68%",
+    "uptimeMonth": "98.77%",
+    "uptimeYear": "99.88%",
     "time": 300,
     "timeDay": 250,
     "timeWeek": 243,
@@ -38,7 +38,8 @@
     "dailyMinutesDown": {
       "2026-08-10": 77,
       "2026-09-03": 28,
-      "2026-12-24": 482
+      "2026-12-24": 508,
+      "2026-12-25": 29
     }
   },
   {
@@ -99,7 +100,6 @@
     "timeMonth": 258,
     "timeYear": 281,
     "dailyMinutesDown": {
-      "2025-12-25": 18,
       "2026-03-20": 20,
       "2026-08-10": 62
     }
@@ -203,10 +203,10 @@
     "slug": "navigator-api-ai",
     "status": "down",
     "uptime": "98.95%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "98.78%",
+    "uptimeDay": "96.15%",
+    "uptimeWeek": "99.18%",
+    "uptimeMonth": "99.73%",
+    "uptimeYear": "98.77%",
     "time": 1601,
     "timeDay": 199,
     "timeWeek": 5503,
@@ -253,7 +253,8 @@
       "2026-11-06": 27,
       "2026-11-30": 36,
       "2026-12-22": 27,
-      "2026-12-24": 1
+      "2026-12-25": 29,
+      "2026-12-24": 27
     }
   },
   {
@@ -289,8 +290,8 @@
     "status": "down",
     "uptime": "90.53%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "88.27%",
-    "uptimeMonth": "21.69%",
+    "uptimeWeek": "88.81%",
+    "uptimeMonth": "21.82%",
     "uptimeYear": "87.88%",
     "time": 505,
     "timeDay": 0,
