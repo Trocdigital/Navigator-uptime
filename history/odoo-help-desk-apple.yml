@@ -1,7 +1,7 @@
 url: https://apple.helpdesk.trocdigital.io/
-status: up
-code: 200
-responseTime: 158
-lastUpdated: 2026-12-24T23:02:45.938Z
+status: down
+code: 503
+responseTime: 99
+lastUpdated: 2026-12-25T17:36:19.200Z
 startTime: 2026-10-29T14:10:46.817Z
 generator: Upptime <https://github.com/upptime/upptime>
