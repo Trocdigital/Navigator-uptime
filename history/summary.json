@@ -26,12 +26,12 @@
     "slug": "navigator-api",
     "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "0.99%",
-    "uptimeWeek": "81.08%",
-    "uptimeMonth": "95.65%",
-    "uptimeYear": "99.62%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "80.40%",
+    "uptimeMonth": "95.49%",
+    "uptimeYear": "99.60%",
     "time": 299,
-    "timeDay": 193,
+    "timeDay": 121,
     "timeWeek": 233,
     "timeMonth": 263,
     "timeYear": 283,
@@ -39,7 +39,8 @@
       "2026-08-10": 77,
       "2026-09-03": 28,
       "2026-12-24": 508,
-      "2026-12-25": 1399
+      "2026-12-26": 28,
+      "2026-12-25": 1440
     }
   },
   {
@@ -110,11 +111,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/pokemon.tickets.trocdigital.io.ico",
     "slug": "ticket-system-zammad-pokemon-trocglobal",
     "status": "down",
-    "uptime": "99.84%",
-    "uptimeDay": "76.02%",
-    "uptimeWeek": "96.57%",
-    "uptimeMonth": "99.21%",
-    "uptimeYear": "99.72%",
+    "uptime": "99.83%",
+    "uptimeDay": "71.22%",
+    "uptimeWeek": "95.89%",
+    "uptimeMonth": "99.05%",
+    "uptimeYear": "99.70%",
     "time": 371,
     "timeDay": 204,
     "timeWeek": 519,
@@ -153,7 +154,8 @@
       "2026-09-15": 29,
       "2026-09-16": 32,
       "2026-10-21": 30,
-      "2026-12-25": 345
+      "2026-12-26": 28,
+      "2026-12-25": 386
     }
   },
   {
@@ -162,11 +164,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/troc.erp.trocdigital.io.ico",
     "slug": "troc-erp-odoo",
     "status": "down",
-    "uptime": "99.96%",
-    "uptimeDay": "76.03%",
-    "uptimeWeek": "96.58%",
-    "uptimeMonth": "99.21%",
-    "uptimeYear": "99.92%",
+    "uptime": "99.95%",
+    "uptimeDay": "71.23%",
+    "uptimeWeek": "95.89%",
+    "uptimeMonth": "99.05%",
+    "uptimeYear": "99.90%",
     "time": 577,
     "timeDay": 99,
     "timeWeek": 491,
@@ -175,7 +177,8 @@
     "dailyMinutesDown": {
       "2026-06-13": 37,
       "2026-08-10": 52,
-      "2026-12-25": 345
+      "2026-12-26": 28,
+      "2026-12-25": 386
     }
   },
   {
@@ -184,11 +187,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/crm.polestarpilates.com.ico",
     "slug": "ticket-system-odoo-polestar-crm",
     "status": "down",
-    "uptime": "99.80%",
-    "uptimeDay": "76.05%",
-    "uptimeWeek": "96.58%",
-    "uptimeMonth": "99.21%",
-    "uptimeYear": "99.93%",
+    "uptime": "99.79%",
+    "uptimeDay": "71.24%",
+    "uptimeWeek": "95.89%",
+    "uptimeMonth": "99.05%",
+    "uptimeYear": "99.91%",
     "time": 484,
     "timeDay": 133,
     "timeWeek": 368,
@@ -196,7 +199,8 @@
     "timeYear": 513,
     "dailyMinutesDown": {
       "2026-08-10": 47,
-      "2026-12-25": 345
+      "2026-12-26": 28,
+      "2026-12-25": 386
     }
   },
   {
@@ -205,13 +209,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/api-ai.trocdigital.io.ico",
     "slug": "navigator-api-ai",
     "status": "down",
-    "uptime": "98.75%",
-    "uptimeDay": "1.60%",
-    "uptimeWeek": "85.67%",
-    "uptimeMonth": "96.62%",
-    "uptimeYear": "98.51%",
+    "uptime": "98.74%",
+    "uptimeDay": "0.61%",
+    "uptimeWeek": "84.99%",
+    "uptimeMonth": "96.46%",
+    "uptimeYear": "98.50%",
     "time": 1601,
-    "timeDay": 245,
+    "timeDay": 221,
     "timeWeek": 3963,
     "timeMonth": 4838,
     "timeYear": 1968,
@@ -256,8 +260,9 @@
       "2026-11-06": 27,
       "2026-11-30": 36,
       "2026-12-22": 27,
-      "2026-12-25": 1390,
-      "2026-12-24": 27
+      "2026-12-25": 1431,
+      "2026-12-24": 27,
+      "2026-12-26": 28
     }
   },
   {
@@ -266,11 +271,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/apple.tickets.trocdigital.io.ico",
     "slug": "zammad-apple",
     "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "76.08%",
-    "uptimeWeek": "96.58%",
-    "uptimeMonth": "99.21%",
-    "uptimeYear": "99.89%",
+    "uptime": "99.90%",
+    "uptimeDay": "71.27%",
+    "uptimeWeek": "95.90%",
+    "uptimeMonth": "99.06%",
+    "uptimeYear": "99.87%",
     "time": 305,
     "timeDay": 195,
     "timeWeek": 425,
@@ -283,7 +288,8 @@
       "2026-05-06": 49,
       "2026-08-10": 38,
       "2026-10-06": 55,
-      "2026-12-25": 345
+      "2026-12-26": 28,
+      "2026-12-25": 385
     }
   },
   {
@@ -295,7 +301,7 @@
     "uptime": "90.55%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "24.94%",
+    "uptimeMonth": "25.10%",
     "uptimeYear": "87.88%",
     "time": 505,
     "timeDay": 0,
@@ -387,11 +393,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/employee-hub.erp.trocdigital.io.ico",
     "slug": "odoo-employee-hub",
     "status": "down",
-    "uptime": "97.53%",
-    "uptimeDay": "76.11%",
-    "uptimeWeek": "96.32%",
-    "uptimeMonth": "99.15%",
-    "uptimeYear": "96.83%",
+    "uptime": "97.52%",
+    "uptimeDay": "71.30%",
+    "uptimeWeek": "95.63%",
+    "uptimeMonth": "99.00%",
+    "uptimeYear": "96.82%",
     "time": 480,
     "timeDay": 114,
     "timeWeek": 367,
@@ -413,7 +419,8 @@
       "2026-03-21": 728,
       "2026-08-10": 23,
       "2026-12-24": 27,
-      "2026-12-25": 344
+      "2026-12-26": 28,
+      "2026-12-25": 385
     }
   },
   {
@@ -422,11 +429,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/roadshows.erp.trocdigital.io.ico",
     "slug": "odoo-roadshow",
     "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "76.13%",
-    "uptimeWeek": "96.59%",
-    "uptimeMonth": "99.22%",
-    "uptimeYear": "99.90%",
+    "uptime": "99.91%",
+    "uptimeDay": "71.32%",
+    "uptimeWeek": "95.90%",
+    "uptimeMonth": "99.06%",
+    "uptimeYear": "99.88%",
     "time": 465,
     "timeDay": 107,
     "timeWeek": 358,
@@ -438,7 +445,8 @@
       "2026-07-05": 52,
       "2026-08-10": 18,
       "2026-08-30": 31,
-      "2026-12-25": 344
+      "2026-12-26": 28,
+      "2026-12-25": 385
     }
   },
   {
@@ -447,11 +455,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/crm-att.erp.trocdigital.io.ico",
     "slug": "crm-att-odoo",
     "status": "down",
-    "uptime": "91.97%",
-    "uptimeDay": "76.14%",
-    "uptimeWeek": "96.59%",
-    "uptimeMonth": "99.22%",
-    "uptimeYear": "90.37%",
+    "uptime": "91.96%",
+    "uptimeDay": "71.33%",
+    "uptimeWeek": "95.90%",
+    "uptimeMonth": "99.06%",
+    "uptimeYear": "90.36%",
     "time": 269,
     "timeDay": 110,
     "timeWeek": 212,
@@ -495,7 +503,8 @@
       "2026-03-20": 1440,
       "2026-03-19": 417,
       "2026-10-19": 29,
-      "2026-12-25": 344
+      "2026-12-26": 28,
+      "2026-12-25": 384
     }
   },
   {
@@ -504,11 +513,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/epson-events.erp.trocdigital.io.ico",
     "slug": "epson-events-odoo",
     "status": "down",
-    "uptime": "99.93%",
-    "uptimeDay": "76.16%",
-    "uptimeWeek": "96.59%",
-    "uptimeMonth": "99.22%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.92%",
+    "uptimeDay": "71.35%",
+    "uptimeWeek": "95.91%",
+    "uptimeMonth": "99.06%",
+    "uptimeYear": "99.90%",
     "time": 412,
     "timeDay": 122,
     "timeWeek": 349,
@@ -519,7 +528,8 @@
       "2026-06-13": 37,
       "2026-10-19": 29,
       "2026-11-11": 32,
-      "2026-12-25": 343
+      "2026-12-26": 28,
+      "2026-12-25": 384
     }
   },
   {
@@ -528,11 +538,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/weprotectu.trocdigital.io.ico",
     "slug": "we-protec-u-production-global-leaks",
     "status": "down",
-    "uptime": "96.62%",
-    "uptimeDay": "97.31%",
-    "uptimeWeek": "99.62%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "95.82%",
+    "uptime": "96.61%",
+    "uptimeDay": "92.50%",
+    "uptimeWeek": "98.93%",
+    "uptimeMonth": "99.75%",
+    "uptimeYear": "95.80%",
     "time": 166,
     "timeDay": 0,
     "timeWeek": 273,
@@ -607,7 +617,8 @@
       "2026-10-15": 1440,
       "2026-10-14": 1440,
       "2026-10-13": 1411,
-      "2026-12-25": 39
+      "2026-12-26": 28,
+      "2026-12-25": 79
     }
   },
   {
@@ -616,18 +627,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/pokemon.helpdesk.trocdigital.io.ico",
     "slug": "odoo-help-desk-pokemon",
     "status": "down",
-    "uptime": "99.58%",
-    "uptimeDay": "76.17%",
-    "uptimeWeek": "96.60%",
-    "uptimeMonth": "99.22%",
-    "uptimeYear": "99.58%",
+    "uptime": "99.50%",
+    "uptimeDay": "71.36%",
+    "uptimeWeek": "95.91%",
+    "uptimeMonth": "99.06%",
+    "uptimeYear": "99.50%",
     "time": 223,
     "timeDay": 108,
     "timeWeek": 161,
     "timeMonth": 208,
     "timeYear": 223,
     "dailyMinutesDown": {
-      "2026-12-25": 343
+      "2026-12-26": 29,
+      "2026-12-25": 384
     }
   },
   {
@@ -636,18 +648,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/apple.helpdesk.trocdigital.io.ico",
     "slug": "odoo-help-desk-apple",
     "status": "down",
-    "uptime": "99.58%",
-    "uptimeDay": "76.18%",
-    "uptimeWeek": "96.60%",
-    "uptimeMonth": "99.22%",
-    "uptimeYear": "99.58%",
+    "uptime": "99.50%",
+    "uptimeDay": "71.37%",
+    "uptimeWeek": "95.91%",
+    "uptimeMonth": "99.06%",
+    "uptimeYear": "99.50%",
     "time": 254,
     "timeDay": 99,
     "timeWeek": 144,
     "timeMonth": 175,
     "timeYear": 254,
     "dailyMinutesDown": {
-      "2026-12-25": 343
+      "2026-12-26": 29,
+      "2026-12-25": 384
     }
   }
 ]
