@@ -1,7 +1,7 @@
 url: https://pokemon.helpdesk.trocdigital.io/
-status: down
-code: 503
-responseTime: 161
-lastUpdated: 2026-12-27T23:19:12.482Z
+status: up
+code: 200
+responseTime: 205
+lastUpdated: 2026-12-28T14:22:15.866Z
 startTime: 2026-10-29T14:10:46.231Z
 generator: Upptime <https://github.com/upptime/upptime>
